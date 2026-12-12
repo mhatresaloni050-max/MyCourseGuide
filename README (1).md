@@ -17,7 +17,7 @@ student's stream, career goal, personality, hobby and budget.
 | Layer    | Technology             |
 |----------|------------------------|
 | Frontend | React.js, HTML, CSS    |
-| Backend  | Python, Flask, Pandas  |
+| Backend  | Python, Flask          |
 | Database | PostgreSQL (Neon)      |
 | Hosting  | Netlify, Render        |
 
